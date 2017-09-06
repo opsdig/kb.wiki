@@ -1,7 +1,3 @@
-![](https://avatars3.githubusercontent.com/u/31505176)
-
----
-
 ### CI/CD
 
 [[Gitlab CI|gitlab-ci]] | [[Jenkins|jenkins]]
