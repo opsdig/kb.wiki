@@ -1,8 +1,8 @@
-### CI/CD
+**CI/CD**
 
 [[Gitlab CI|gitlab-ci]] | [[Jenkins|jenkins]]
 
-### Containers
+**Containers**
 
 [[Docker|docker]] | [[Kubernetes|kubernetes]] | [[Minikube|minikube]]
 
