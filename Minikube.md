@@ -1,7 +1,6 @@
-## Install Minikube
-
 Minikube uses [libmachine](https://github.com/docker/machine/tree/master/libmachine) for provisioning VMs. For more information about minikube, see the [proposal](https://git.k8s.io/community/contributors/design-proposals/local-cluster-ux.md).
 
+## Install Minikube
 
 Install libmachine driver plugin for [xhyve](https://github.com/mist64/xhyve) native macOS Hypervisor:
 
