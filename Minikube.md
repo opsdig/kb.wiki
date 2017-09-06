@@ -25,6 +25,22 @@ $ brew cask install minikube
 
 ```
 
+## Quickstart
+
+## Reusing the Docker daemon
+
+## Managing your Cluster
+
+## Interacting with Cluster
+
+## Networking
+
+## Persistent Volumes
+
+## Mounted Host Folders
+
+## Private Container Registries
+
 ---
 
 - [Install Minikube](https://kubernetes.io/docs/tasks/tools/install-minikube/)
