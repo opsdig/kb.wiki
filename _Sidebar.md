@@ -6,6 +6,10 @@
 
 [[Docker|docker]] | [[Kubernetes|kubernetes]] | [[Minikube|minikube]]
 
+### Cloud
+
+[[GCP|gcp]] | [[AWS|aws]] | [[DigitalOcean||DigitalOcean]] | [[Scaleway|Scaleway]]
+
 ### Project Management
 
 [[Scrum|scrum]] | [[Kanban|kanban]]
