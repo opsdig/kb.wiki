@@ -12,4 +12,4 @@
 
 ### Version Control
 
-[[git|git]] | [[Gitlab|gitlab]] | [[gitolite|gitolite]]
+[[git|git]] | [[Gitlab|gitlab]]
