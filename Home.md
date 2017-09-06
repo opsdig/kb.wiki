@@ -1,3 +1,3 @@
 #### Kubernetes
 
-[[kubernetes|tags/kubernetes]] | [[minikube|tags/minikube]]
+[[kubernetes|tags/kubernetes]] | [[minikube|minikube]]
