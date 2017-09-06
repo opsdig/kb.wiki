@@ -1,0 +1,2 @@
+- [Install Minikube](https://kubernetes.io/docs/tasks/tools/install-minikube/)
+- [Running Kubernetes Locally via Minikube](https://kubernetes.io/docs/getting-started-guides/minikube/)
