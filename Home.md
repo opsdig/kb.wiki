@@ -1,15 +1,19 @@
-### CI/CD
+##### CI/CD
 
 [[Gitlab CI|gitlab-ci]] | [[Jenkins|jenkins]]
 
-### Containers
+##### Containers
 
 [[Docker|docker]] | [[Kubernetes|kubernetes]] | [[Minikube|minikube]]
 
-### Project Management
+##### Cloud
+
+[[GCP|gcp]] | [[AWS|aws]] | [[DigitalOcean||DigitalOcean]] | [[Scaleway|Scaleway]]
+
+##### Project Management
 
 [[Scrum|scrum]] | [[Kanban|kanban]]
 
-### Version Control
+##### Version Control
 
-[[git|git]] | [[Gitlab|gitlab]] | [[gitolite|gitolite]]
+[[git|git]] | [[Gitlab|gitlab]]
