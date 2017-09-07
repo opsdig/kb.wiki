@@ -22,7 +22,6 @@ Install `minikube`:
 
 ```
 $ brew cask install minikube
-
 ```
 
 ## Quickstart
