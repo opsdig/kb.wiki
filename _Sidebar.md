@@ -4,7 +4,7 @@
 
 ##### Containers
 
-[[Docker|docker]] | [[Kubernetes|kubernetes]] | [[Minikube|minikube]]
+[[Docker|docker]] | [[Kubernetes|kubernetes]] | [[Minikube|minikube]] | [[ContainerPilot|containerpilot]]
 
 ##### Cloud
 
